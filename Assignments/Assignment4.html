@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOCUMENT</title>
+    <style>
+    body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .question {
+            background-color: #e8f0ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid blue;
+        }
+
+        .input {
+            background-color: #fff3cd;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid orange;
+        }
+
+        .output {
+            background-color: #d4edda;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid green;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Assignment 4</h2>
+
+    <div class="question">
+        <h3>Question</h3>
+        <p>
+           Write a shell script to accept the age of three students and find out the difference between the age of eldest and youngest student. 
+        </p>
+    </div>
+
+    <div class="input">
+        <h3>Code</h3>
+
+        <pre>
+echo "Enter Age of Student One"
+read a
+
+echo "Enter Age of Student Two"
+read b
+
+echo "Enter Age of Student Three"
+read c
+
+if [ $a -gt $b ] && [ $a -gt $c ]
+then 
+   eldest=$a
+elif [ $b -gt $a ] && [ $b -gt $c ]
+then
+   eldest=$b
+else
+   eldest=$c
+fi      
+ 
+if [ $a -lt $b ] && [ $a -lt $c ]
+then 
+   youngest=$a
+elif [ $b -lt $a ] && [ $b -lt $c ]
+then
+   youngest=$b
+else
+   youngest=$c
+fi            
+
+diff=$((eldest-youngest))
+
+echo "Youngest Age is $youngest"
+echo "Eldest Age is $eldest"
+echo "Difference is $diff" 
+        </pre>
+    </div>
+
+    <div class="output">
+        <h3>Output</h3>
+
+        <pre>
+Enter Age of Student One
+18
+Enter Age of Student Two
+20
+Enter Age of Student Three
+22
+Youngest Age is 18
+Eldest Age is 22
+Difference is 4
+        </pre>
+    </div>
+
+</body>
+</html>
+    
+    

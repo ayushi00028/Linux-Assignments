@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOCUMENT</title>
+    <style>
+    body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .question {
+            background-color: #e8f0ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid blue;
+        }
+
+        .input {
+            background-color: #fff3cd;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid orange;
+        }
+
+        .output {
+            background-color: #d4edda;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid green;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Assignment 3</h2>
+
+    <div class="question">
+        <h3>Question</h3>
+        <p>
+           Write a shell script to input two numbers and print largest of them.
+        </p>
+    </div>
+
+    <div class="input">
+        <h3>Code</h3>
+
+        <pre>
+echo "Enter First Number"
+read a
+
+echo "Enter Second Number"
+read b
+
+if [ $a -gt $b ]
+then 
+   echo "$a is a Largest Number"
+else
+   echo "$b is a Largest Number" 
+        </pre>
+    </div>
+
+    <div class="output">
+        <h3>Output</h3>
+
+        <pre>
+Enter First Number
+56
+Enter Second Number
+65
+65 is a Largest Number
+        </pre>
+    </div>
+
+</body>
+</html>
+    
+    

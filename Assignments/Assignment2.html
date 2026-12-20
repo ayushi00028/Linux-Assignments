@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOCUMENT</title>
+    <style>
+    body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .question {
+            background-color: #e8f0ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid blue;
+        }
+
+        .input {
+            background-color: #fff3cd;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid orange;
+        }
+
+        .output {
+            background-color: #d4edda;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid green;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Assignment 2</h2>
+
+    <div class="question">
+        <h3>Question</h3>
+        <p>
+           Write a shell script to input marks of a student in 3 subjects and display his percentage. 
+        </p>
+    </div>
+
+    <div class="input">
+        <h3>Code</h3>
+
+        <pre>
+echo "Subject One Marks"
+read m1
+
+echo "Subject Two Marks"
+read m2
+
+echo "Subject Three Marks"
+read m3
+
+total=$((m1+m2+m3))
+percentage=$((total*100/300))
+
+echo "Total Marks are $total"
+echo "Percentage is $percentage %"
+        </pre>
+    </div>
+
+    <div class="output">
+        <h3>Output</h3>
+
+        <pre>
+Subject One Marks
+90
+Subject Two Marks
+80
+Subject Tree Marks
+70
+Total Marks are 240
+Percentage is 80%
+        </pre>
+    </div>
+
+</body>
+</html>
+    
+    

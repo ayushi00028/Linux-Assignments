@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Assignments</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        /* HEADER */
+        .header {
+            height: 100px;
+            width: 100%;
+            background-color: blue;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+        }
+        /* MAIN */
+        .main {
+            display: flex;
+            min-height: 75vh;
+            padding: 20px;
+            gap: 20px;
+        }
+        /* LEFT PANE */
+        .left-pane {
+            width: 25%;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .menu {
+            list-style: none;
+        }
+
+        .menu li {
+            margin-bottom: 12px;
+        }
+
+        .menu a {
+            display: block;
+            text-decoration: none;
+            background-color: blue;
+            color: white;
+            padding: 12px;
+            text-align: center;
+            border-radius: 5px;
+        }
+        .menu a:hover {
+            background-color: darkblue;
+        }
+        /* RIGHT PANE */
+        .right-pane {
+            flex: 1;
+            min-width: 0;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        /* IFRAME */
+       .right-pane iframe {
+           display: block;
+           width: 100%;
+           height: 650px;
+           border: none;
+           background-color: white;
+        }
+        /* QUESTION */
+        .question {
+            background-color: #e8f0ff;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 5px solid blue;
+        }
+        /* CODE */
+        .input {
+            background-color: #fff3cd;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid orange;
+        }
+        /* OUTPUT */
+        .output {
+            background-color: #d4edda;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid green;
+        }
+        pre {
+            white-space: pre-wrap;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-top: 10px;
+        }
+        h2 {
+            color: blue;
+        }
+        /* FOOTER */
+        .footer {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+       .footer-links {
+            margin-top: 10px;
+        }
+       .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+        /* RESPONSIVE */
+        @media(max-width: 768px) {
+            .main {
+                flex-direction: column;
+            }
+
+            .left-pane, .right-pane {
+                width: 100%;
+            }
+
+            .header h4 {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Linux Assignments</h1>
+        <h4>Ayushi Sharma - BCA First Semester - Dezyne École College</h4>
+    </div>
+
+    <!-- MAIN SECTION -->
+   <section class="main">
+
+    <!-- LEFT PANE -->
+    <div class="left-pane">
+        <ul class="menu">
+            <li><a href="Assignments/Assignment1.html"
+                target="assignmentFrame">Assignment 1</a></li>
+
+            <li><a href="Assignments/Assignment2.html"
+                target="assignmentFrame">Assignment 2</a></li>
+
+            <li><a href="Assignments/Assignment3.html"
+                target="assignmentFrame">Assignment 3</a></li>
+
+            <li><a href="Assignments/Assignment4.html"
+                target="assignmentFrame">Assignment 4</a></li>
+            
+            <li><a href="Assignments/Assignment5.html"
+                target="assignmentFrame">Assignment 5</a></li> 
+                
+            <li><a href="Assignments/Assignment6.html"
+                target="assignmentFrame">Assignment 6</a></li> 
+                
+            <li><a href="Assignments/Assignment7.html"
+                target="assignmentFrame">Assignment 7</a></li> 
+                
+            <li><a href="Assignments/Assignment8.html"
+                target="assignmentFrame">Assignment 8</a></li> 
+                
+            <li><a href="Assignments/Assignment9.html"
+                target="assignmentFrame">Assignment 9</a></li> 
+                
+            <li><a href="Assignments/Assignment10.html"
+                target="assignmentFrame">Assignment 10</a></li> 
+                
+            <li><a href="Assignments/Assignment11.html"
+                target="assignmentFrame">Assignment 11</a></li> 
+                
+            <li><a href="Assignments/Assignment12.html"
+                target="assignmentFrame">Assignment 12</a></li>     
+        </ul>
+    </div>
+
+    <!-- RIGHT PANE -->
+    <div class="right-pane">
+
+        <iframe
+            name="assignmentFrame"
+            src="Assignments/Assignment1.html">
+        </iframe>
+        
+
+    </div>
+   </section>
+
+   <!-- FOOTER OUTSIDE MAIN -->
+   <footer class="footer"> 
+
+    <div class="footer-content">
+        &copy; 2026. Designed & Developed By - Ayushi Sharma
+    </div>
+    <div class="footer-links">
+        <a href="#"><i class="fa fa-brands fa-solid fa-linkedin"></i></a>
+        <a href="#"><i class="fa fa-brands fa-solid fa-github"></i></a>
+    </div>
+</footer>
+</body>
+</html>
